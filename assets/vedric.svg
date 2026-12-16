@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370">
+<title>Védric Loïc Eboa Ebolo • Senior AI Platform Engineer</title>
+<defs><radialGradient id="bg" cx=".8" cy=".5" r=".65"><stop stop-color="#422f2b"/><stop offset=".55" stop-color="#151b23"/><stop offset="1" stop-color="#0b1017"/></radialGradient>
+<linearGradient id="wire" x2="1" y2=".6"><stop stop-color="#fff5c8"/><stop offset=".35" stop-color="#f89a64"/><stop offset=".65" stop-color="#a94b38"/><stop offset="1" stop-color="#ffe2ad"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ddd" opacity=".17"/></pattern></defs>
+<rect width="1200" height="370" rx="20" fill="url(#bg)"/><rect x="666" width="525" height="370" fill="url(#grid)"/>
+<g transform="translate(944 185) rotate(-23)" fill="none">
+<ellipse rx="228" ry="129" stroke="#ffe0bf" stroke-dasharray="3 7" opacity=".45"/>
+<ellipse cx="132.0" cy="0.0" rx="52.0" ry="86" transform="rotate(0.0 132.0 0.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.98"/>
+<ellipse cx="131.8" cy="5.0" rx="55.1" ry="86" transform="rotate(3.3 131.8 5.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.98"/>
+<ellipse cx="131.1" cy="10.0" rx="58.2" ry="86" transform="rotate(6.7 131.1 10.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.96"/>
+<ellipse cx="130.0" cy="14.9" rx="61.0" ry="86" transform="rotate(10.0 130.0 14.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.94"/>
+<ellipse cx="128.4" cy="19.8" rx="63.6" ry="86" transform="rotate(13.3 128.4 19.8)" stroke="url(#wire)" stroke-width="1.65" opacity="0.91"/>
+<ellipse cx="126.5" cy="24.7" rx="65.8" ry="86" transform="rotate(16.7 126.5 24.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.88"/>
+<ellipse cx="124.0" cy="29.4" rx="67.6" ry="86" transform="rotate(20.0 124.0 29.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.83"/>
+<ellipse cx="121.2" cy="34.1" rx="68.9" ry="86" transform="rotate(23.3 121.2 34.1)" stroke="url(#wire)" stroke-width="1.65" opacity="0.79"/>
+<ellipse cx="118.0" cy="38.6" rx="69.7" ry="86" transform="rotate(26.7 118.0 38.6)" stroke="url(#wire)" stroke-width="1.65" opacity="0.74"/>
+<ellipse cx="114.3" cy="43.0" rx="70.0" ry="86" transform="rotate(30.0 114.3 43.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.69"/>
+<ellipse cx="110.3" cy="47.3" rx="69.7" ry="86" transform="rotate(33.3 110.3 47.3)" stroke="url(#wire)" stroke-width="1.65" opacity="0.64"/>
+<ellipse cx="105.9" cy="51.4" rx="68.9" ry="86" transform="rotate(36.7 105.9 51.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.59"/>
+<ellipse cx="101.1" cy="55.3" rx="67.6" ry="86" transform="rotate(40.0 101.1 55.3)" stroke="url(#wire)" stroke-width="1.65" opacity="0.55"/>
+<ellipse cx="96.0" cy="59.0" rx="65.8" ry="86" transform="rotate(43.3 96.0 59.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.50"/>
+<ellipse cx="90.6" cy="62.6" rx="63.6" ry="86" transform="rotate(46.7 90.6 62.6)" stroke="url(#wire)" stroke-width="1.65" opacity="0.47"/>
+<ellipse cx="84.8" cy="65.9" rx="61.0" ry="86" transform="rotate(50.0 84.8 65.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.44"/>
+<ellipse cx="78.8" cy="69.0" rx="58.2" ry="86" transform="rotate(53.3 78.8 69.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.42"/>
+<ellipse cx="72.5" cy="71.9" rx="55.1" ry="86" transform="rotate(56.7 72.5 71.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.40"/>
+<ellipse cx="66.0" cy="74.5" rx="52.0" ry="86" transform="rotate(60.0 66.0 74.5)" stroke="url(#wire)" stroke-width="1.65" opacity="0.40"/>
+<ellipse cx="59.2" cy="76.9" rx="48.9" ry="86" transform="rotate(63.3 59.2 76.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.40"/>
+<ellipse cx="52.3" cy="79.0" rx="45.8" ry="86" transform="rotate(66.7 52.3 79.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.42"/>
+<ellipse cx="45.1" cy="80.8" rx="43.0" ry="86" transform="rotate(70.0 45.1 80.8)" stroke="url(#wire)" stroke-width="1.65" opacity="0.44"/>
+<ellipse cx="37.9" cy="82.4" rx="40.4" ry="86" transform="rotate(73.3 37.9 82.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.47"/>
+<ellipse cx="30.4" cy="83.7" rx="38.2" ry="86" transform="rotate(76.7 30.4 83.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.50"/>
+<ellipse cx="22.9" cy="84.7" rx="36.4" ry="86" transform="rotate(80.0 22.9 84.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.54"/>
+<ellipse cx="15.3" cy="85.4" rx="35.1" ry="86" transform="rotate(83.3 15.3 85.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.59"/>
+<ellipse cx="7.7" cy="85.9" rx="34.3" ry="86" transform="rotate(86.7 7.7 85.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.64"/>
+<ellipse cx="0.0" cy="86.0" rx="34.0" ry="86" transform="rotate(90.0 0.0 86.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.69"/>
+<ellipse cx="-7.7" cy="85.9" rx="34.3" ry="86" transform="rotate(93.3 -7.7 85.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.74"/>
+<ellipse cx="-15.3" cy="85.4" rx="35.1" ry="86" transform="rotate(96.7 -15.3 85.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.79"/>
+<ellipse cx="-22.9" cy="84.7" rx="36.4" ry="86" transform="rotate(100.0 -22.9 84.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.83"/>
+<ellipse cx="-30.4" cy="83.7" rx="38.2" ry="86" transform="rotate(103.3 -30.4 83.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.88"/>
+<ellipse cx="-37.9" cy="82.4" rx="40.4" ry="86" transform="rotate(106.7 -37.9 82.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.91"/>
+<ellipse cx="-45.1" cy="80.8" rx="43.0" ry="86" transform="rotate(110.0 -45.1 80.8)" stroke="url(#wire)" stroke-width="1.65" opacity="0.94"/>
+<ellipse cx="-52.3" cy="79.0" rx="45.8" ry="86" transform="rotate(113.3 -52.3 79.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.96"/>
+<ellipse cx="-59.2" cy="76.9" rx="48.9" ry="86" transform="rotate(116.7 -59.2 76.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.98"/>
+<ellipse cx="-66.0" cy="74.5" rx="52.0" ry="86" transform="rotate(120.0 -66.0 74.5)" stroke="url(#wire)" stroke-width="1.65" opacity="0.98"/>
+<ellipse cx="-72.5" cy="71.9" rx="55.1" ry="86" transform="rotate(123.3 -72.5 71.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.98"/>
+<ellipse cx="-78.8" cy="69.0" rx="58.2" ry="86" transform="rotate(126.7 -78.8 69.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.96"/>
+<ellipse cx="-84.8" cy="65.9" rx="61.0" ry="86" transform="rotate(130.0 -84.8 65.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.94"/>
+<ellipse cx="-90.6" cy="62.6" rx="63.6" ry="86" transform="rotate(133.3 -90.6 62.6)" stroke="url(#wire)" stroke-width="1.65" opacity="0.91"/>
+<ellipse cx="-96.0" cy="59.0" rx="65.8" ry="86" transform="rotate(136.7 -96.0 59.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.88"/>
+<ellipse cx="-101.1" cy="55.3" rx="67.6" ry="86" transform="rotate(140.0 -101.1 55.3)" stroke="url(#wire)" stroke-width="1.65" opacity="0.83"/>
+<ellipse cx="-105.9" cy="51.4" rx="68.9" ry="86" transform="rotate(143.3 -105.9 51.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.79"/>
+<ellipse cx="-110.3" cy="47.3" rx="69.7" ry="86" transform="rotate(146.7 -110.3 47.3)" stroke="url(#wire)" stroke-width="1.65" opacity="0.74"/>
+<ellipse cx="-114.3" cy="43.0" rx="70.0" ry="86" transform="rotate(150.0 -114.3 43.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.69"/>
+<ellipse cx="-118.0" cy="38.6" rx="69.7" ry="86" transform="rotate(153.3 -118.0 38.6)" stroke="url(#wire)" stroke-width="1.65" opacity="0.64"/>
+<ellipse cx="-121.2" cy="34.1" rx="68.9" ry="86" transform="rotate(156.7 -121.2 34.1)" stroke="url(#wire)" stroke-width="1.65" opacity="0.59"/>
+<ellipse cx="-124.0" cy="29.4" rx="67.6" ry="86" transform="rotate(160.0 -124.0 29.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.55"/>
+<ellipse cx="-126.5" cy="24.7" rx="65.8" ry="86" transform="rotate(163.3 -126.5 24.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.50"/>
+<ellipse cx="-128.4" cy="19.8" rx="63.6" ry="86" transform="rotate(166.7 -128.4 19.8)" stroke="url(#wire)" stroke-width="1.65" opacity="0.47"/>
+<ellipse cx="-130.0" cy="14.9" rx="61.0" ry="86" transform="rotate(170.0 -130.0 14.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.44"/>
+<ellipse cx="-131.1" cy="10.0" rx="58.2" ry="86" transform="rotate(173.3 -131.1 10.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.42"/>
+<ellipse cx="-131.8" cy="5.0" rx="55.1" ry="86" transform="rotate(176.7 -131.8 5.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.40"/>
+<ellipse cx="-132.0" cy="0.0" rx="52.0" ry="86" transform="rotate(180.0 -132.0 0.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.40"/>
+<ellipse cx="-131.8" cy="-5.0" rx="48.9" ry="86" transform="rotate(183.3 -131.8 -5.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.40"/>
+<ellipse cx="-131.1" cy="-10.0" rx="45.8" ry="86" transform="rotate(186.7 -131.1 -10.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.42"/>
+<ellipse cx="-130.0" cy="-14.9" rx="43.0" ry="86" transform="rotate(190.0 -130.0 -14.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.44"/>
+<ellipse cx="-128.4" cy="-19.8" rx="40.4" ry="86" transform="rotate(193.3 -128.4 -19.8)" stroke="url(#wire)" stroke-width="1.65" opacity="0.47"/>
+<ellipse cx="-126.5" cy="-24.7" rx="38.2" ry="86" transform="rotate(196.7 -126.5 -24.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.50"/>
+<ellipse cx="-124.0" cy="-29.4" rx="36.4" ry="86" transform="rotate(200.0 -124.0 -29.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.54"/>
+<ellipse cx="-121.2" cy="-34.1" rx="35.1" ry="86" transform="rotate(203.3 -121.2 -34.1)" stroke="url(#wire)" stroke-width="1.65" opacity="0.59"/>
+<ellipse cx="-118.0" cy="-38.6" rx="34.3" ry="86" transform="rotate(206.7 -118.0 -38.6)" stroke="url(#wire)" stroke-width="1.65" opacity="0.64"/>
+<ellipse cx="-114.3" cy="-43.0" rx="34.0" ry="86" transform="rotate(210.0 -114.3 -43.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.69"/>
+<ellipse cx="-110.3" cy="-47.3" rx="34.3" ry="86" transform="rotate(213.3 -110.3 -47.3)" stroke="url(#wire)" stroke-width="1.65" opacity="0.74"/>
+<ellipse cx="-105.9" cy="-51.4" rx="35.1" ry="86" transform="rotate(216.7 -105.9 -51.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.79"/>
+<ellipse cx="-101.1" cy="-55.3" rx="36.4" ry="86" transform="rotate(220.0 -101.1 -55.3)" stroke="url(#wire)" stroke-width="1.65" opacity="0.84"/>
+<ellipse cx="-96.0" cy="-59.0" rx="38.2" ry="86" transform="rotate(223.3 -96.0 -59.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.88"/>
+<ellipse cx="-90.6" cy="-62.6" rx="40.4" ry="86" transform="rotate(226.7 -90.6 -62.6)" stroke="url(#wire)" stroke-width="1.65" opacity="0.91"/>
+<ellipse cx="-84.8" cy="-65.9" rx="43.0" ry="86" transform="rotate(230.0 -84.8 -65.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.94"/>
+<ellipse cx="-78.8" cy="-69.0" rx="45.8" ry="86" transform="rotate(233.3 -78.8 -69.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.96"/>
+<ellipse cx="-72.5" cy="-71.9" rx="48.9" ry="86" transform="rotate(236.7 -72.5 -71.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.98"/>
+<ellipse cx="-66.0" cy="-74.5" rx="52.0" ry="86" transform="rotate(240.0 -66.0 -74.5)" stroke="url(#wire)" stroke-width="1.65" opacity="0.98"/>
+<ellipse cx="-59.2" cy="-76.9" rx="55.1" ry="86" transform="rotate(243.3 -59.2 -76.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.98"/>
+<ellipse cx="-52.3" cy="-79.0" rx="58.2" ry="86" transform="rotate(246.7 -52.3 -79.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.96"/>
+<ellipse cx="-45.1" cy="-80.8" rx="61.0" ry="86" transform="rotate(250.0 -45.1 -80.8)" stroke="url(#wire)" stroke-width="1.65" opacity="0.94"/>
+<ellipse cx="-37.9" cy="-82.4" rx="63.6" ry="86" transform="rotate(253.3 -37.9 -82.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.91"/>
+<ellipse cx="-30.4" cy="-83.7" rx="65.8" ry="86" transform="rotate(256.7 -30.4 -83.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.88"/>
+<ellipse cx="-22.9" cy="-84.7" rx="67.6" ry="86" transform="rotate(260.0 -22.9 -84.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.83"/>
+<ellipse cx="-15.3" cy="-85.4" rx="68.9" ry="86" transform="rotate(263.3 -15.3 -85.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.79"/>
+<ellipse cx="-7.7" cy="-85.9" rx="69.7" ry="86" transform="rotate(266.7 -7.7 -85.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.74"/>
+<ellipse cx="-0.0" cy="-86.0" rx="70.0" ry="86" transform="rotate(270.0 -0.0 -86.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.69"/>
+<ellipse cx="7.7" cy="-85.9" rx="69.7" ry="86" transform="rotate(273.3 7.7 -85.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.64"/>
+<ellipse cx="15.3" cy="-85.4" rx="68.9" ry="86" transform="rotate(276.7 15.3 -85.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.59"/>
+<ellipse cx="22.9" cy="-84.7" rx="67.6" ry="86" transform="rotate(280.0 22.9 -84.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.54"/>
+<ellipse cx="30.4" cy="-83.7" rx="65.8" ry="86" transform="rotate(283.3 30.4 -83.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.50"/>
+<ellipse cx="37.9" cy="-82.4" rx="63.6" ry="86" transform="rotate(286.7 37.9 -82.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.47"/>
+<ellipse cx="45.1" cy="-80.8" rx="61.0" ry="86" transform="rotate(290.0 45.1 -80.8)" stroke="url(#wire)" stroke-width="1.65" opacity="0.44"/>
+<ellipse cx="52.3" cy="-79.0" rx="58.2" ry="86" transform="rotate(293.3 52.3 -79.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.42"/>
+<ellipse cx="59.2" cy="-76.9" rx="55.1" ry="86" transform="rotate(296.7 59.2 -76.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.40"/>
+<ellipse cx="66.0" cy="-74.5" rx="52.0" ry="86" transform="rotate(300.0 66.0 -74.5)" stroke="url(#wire)" stroke-width="1.65" opacity="0.40"/>
+<ellipse cx="72.5" cy="-71.9" rx="48.9" ry="86" transform="rotate(303.3 72.5 -71.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.40"/>
+<ellipse cx="78.8" cy="-69.0" rx="45.8" ry="86" transform="rotate(306.7 78.8 -69.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.42"/>
+<ellipse cx="84.8" cy="-65.9" rx="43.0" ry="86" transform="rotate(310.0 84.8 -65.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.44"/>
+<ellipse cx="90.6" cy="-62.6" rx="40.4" ry="86" transform="rotate(313.3 90.6 -62.6)" stroke="url(#wire)" stroke-width="1.65" opacity="0.47"/>
+<ellipse cx="96.0" cy="-59.0" rx="38.2" ry="86" transform="rotate(316.7 96.0 -59.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.50"/>
+<ellipse cx="101.1" cy="-55.3" rx="36.4" ry="86" transform="rotate(320.0 101.1 -55.3)" stroke="url(#wire)" stroke-width="1.65" opacity="0.54"/>
+<ellipse cx="105.9" cy="-51.4" rx="35.1" ry="86" transform="rotate(323.3 105.9 -51.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.59"/>
+<ellipse cx="110.3" cy="-47.3" rx="34.3" ry="86" transform="rotate(326.7 110.3 -47.3)" stroke="url(#wire)" stroke-width="1.65" opacity="0.64"/>
+<ellipse cx="114.3" cy="-43.0" rx="34.0" ry="86" transform="rotate(330.0 114.3 -43.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.69"/>
+<ellipse cx="118.0" cy="-38.6" rx="34.3" ry="86" transform="rotate(333.3 118.0 -38.6)" stroke="url(#wire)" stroke-width="1.65" opacity="0.74"/>
+<ellipse cx="121.2" cy="-34.1" rx="35.1" ry="86" transform="rotate(336.7 121.2 -34.1)" stroke="url(#wire)" stroke-width="1.65" opacity="0.79"/>
+<ellipse cx="124.0" cy="-29.4" rx="36.4" ry="86" transform="rotate(340.0 124.0 -29.4)" stroke="url(#wire)" stroke-width="1.65" opacity="0.83"/>
+<ellipse cx="126.5" cy="-24.7" rx="38.2" ry="86" transform="rotate(343.3 126.5 -24.7)" stroke="url(#wire)" stroke-width="1.65" opacity="0.88"/>
+<ellipse cx="128.4" cy="-19.8" rx="40.4" ry="86" transform="rotate(346.7 128.4 -19.8)" stroke="url(#wire)" stroke-width="1.65" opacity="0.91"/>
+<ellipse cx="130.0" cy="-14.9" rx="43.0" ry="86" transform="rotate(350.0 130.0 -14.9)" stroke="url(#wire)" stroke-width="1.65" opacity="0.94"/>
+<ellipse cx="131.1" cy="-10.0" rx="45.8" ry="86" transform="rotate(353.3 131.1 -10.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.96"/>
+<ellipse cx="131.8" cy="-5.0" rx="48.9" ry="86" transform="rotate(356.7 131.8 -5.0)" stroke="url(#wire)" stroke-width="1.65" opacity="0.98"/>
+<circle cx="228" r="5" fill="#ffe1ae"/><circle cx="-228" r="5" fill="#ffe1ae"/></g>
+<g font-family="Arial, sans-serif" fill="#fff5e4">
+<path d="M56 59h18l10 20 14-34 11 14h18" stroke="#f8a776" fill="none" stroke-width="4"/>
+<text x="146" y="68" font-size="21" font-family="monospace" letter-spacing="3" fill="#ffb483">PARIS  /  FRANCE</text>
+<text x="52" y="165" font-size="61" font-weight="700" letter-spacing="-2.5">Védric Loïc Eboa Ebolo</text>
+<text x="56" y="229" font-size="43" letter-spacing="-1" fill="#ffb483">Senior AI Platform Engineer</text>
+<text x="57" y="311" font-size="27" fill="#c6d0dc">Cloud infrastructure   •   Security   •   SRE</text></g></svg>
