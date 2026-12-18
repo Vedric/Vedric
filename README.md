@@ -54,58 +54,53 @@ I built a shared secrets management platform with HashiCorp Vault on Azure Kuber
 
 ## 🏅 Certifications
 
-**AWS · Cloud engineering & security**
+<p align="center"><strong>AWS · Architecture, development &amp; security</strong></p>
 
 <p align="center">
-<a href="https://www.credly.com/badges/9916d1da-9e51-4854-902d-2971c2b00910/public_url"><img src="https://images.credly.com/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png" alt="AWS Certified DevOps Engineer – Professional" title="AWS Certified DevOps Engineer – Professional" width="94"></a>
-  &nbsp;
-<a href="https://www.credly.com/badges/fa1206c9-c0b1-4e87-8877-fa30c5021667/public_url"><img src="https://images.credly.com/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png" alt="AWS Certified Security – Specialty" title="AWS Certified Security – Specialty" width="94"></a>
-  &nbsp;
-<a href="https://www.credly.com/badges/d74362e1-011b-4cc4-912e-12f070e645c8"><img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" alt="AWS Certified Developer – Associate" title="AWS Certified Developer – Associate" width="94"></a>
+  <a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" title="AWS Certified Solutions Architect – Associate" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/d74362e1-011b-4cc4-912e-12f070e645c8"><img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" alt="AWS Certified Developer – Associate" title="AWS Certified Developer – Associate" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/9916d1da-9e51-4854-902d-2971c2b00910/public_url"><img src="https://images.credly.com/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png" alt="AWS Certified DevOps Engineer – Professional" title="AWS Certified DevOps Engineer – Professional" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/fa1206c9-c0b1-4e87-8877-fa30c5021667/public_url"><img src="https://images.credly.com/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png" alt="AWS Certified Security – Specialty" title="AWS Certified Security – Specialty" width="92"></a>
 </p>
 
-**Observability · Tracing, metrics & APM**
+<p align="center"><strong>Cloud DevOps &amp; Kubernetes</strong></p>
 
 <p align="center">
-<a href="https://www.credly.com/badges/26026ce5-bc66-4ee2-9304-5e1882c59465/public_url"><img src="https://images.credly.com/images/3d3f7131-83a4-4427-8a68-150ca90bcc23/blob" alt="OTCA: OpenTelemetry Certified Associate" title="OTCA: OpenTelemetry Certified Associate" width="94"></a>
-  &nbsp;
-<a href="https://www.credly.com/badges/a095f30e-daad-4ba9-ac9e-aaeb90602b66/public_url"><img src="https://images.credly.com/images/1435c0bc-5a70-4618-a65f-b5da82d29fd2/blob" alt="Datadog Certified: APM &amp; Distributed Tracing Fundamentals" title="Datadog Certified: APM &amp; Distributed Tracing Fundamentals" width="94"></a>
-  &nbsp;
-<a href="https://www.credly.com/badges/bf5db6b4-99cc-4244-8ead-18da83659f90/public_url"><img src="https://images.credly.com/images/0d14cdae-32ce-4941-ac18-6ed93f628d33/blob" alt="Dynatrace Implementation Professional Certification" title="Dynatrace Implementation Professional Certification" width="94"></a>
-  &nbsp;
-<a href="https://www.credly.com/badges/a1bc7cdc-65c8-4135-9d47-475e29f8c296"><img src="https://images.credly.com/images/ee1c3418-05e1-48b7-84e1-aa26076a2f41/image.png" alt="Splunk O11y Cloud Certified Metrics User" title="Splunk O11y Cloud Certified Metrics User" width="94"></a>
+  <a href="https://learn.microsoft.com/credentials/certifications/devops-engineer"><img src="https://learn.microsoft.com/fr-fr/media/learn/certification/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified: DevOps Engineer Expert" title="Microsoft Certified: DevOps Engineer Expert" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/7d9448c4-5a9b-47f0-a205-476997efddfd/public_url"><img src="https://images.credly.com/images/33f08b7e-fa6a-41cd-810a-21cc1c336f6d/image.png" alt="Professional Cloud DevOps Engineer Certification" title="Professional Cloud DevOps Engineer Certification" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" alt="CKA: Certified Kubernetes Administrator" title="CKA: Certified Kubernetes Administrator" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" alt="CKAD: Certified Kubernetes Application Developer" title="CKAD: Certified Kubernetes Application Developer" width="92"></a>
 </p>
 
-<details>
-<summary>Previous certifications (expired)</summary>
+<p align="center"><strong>Infrastructure automation &amp; Linux</strong></p>
 
 <p align="center">
-  <a href="https://learn.microsoft.com/credentials/certifications/devops-engineer"><img src="https://learn.microsoft.com/fr-fr/media/learn/certification/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified: DevOps Engineer Expert" title="Microsoft Certified: DevOps Engineer Expert" width="74"></a><br>
-  <a href="https://learn.microsoft.com/credentials/certifications/devops-engineer">Microsoft Certified: DevOps Engineer Expert</a><br>
-  <sub>October 2025 – October 2026</sub>
+  <a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob" alt="HashiCorp Certified: Terraform Associate (003)" title="HashiCorp Certified: Terraform Associate (003)" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/df4166cd-84b7-444f-8972-ecc1e1f55783/blob" alt="HashiCorp Certified: Vault Associate (002)" title="HashiCorp Certified: Vault Associate (002)" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/3055d1db-abcf-4d12-9de3-639aa9073626/public_url"><img src="https://images.credly.com/images/8d1dd8e5-c702-4ba1-9167-1d58bbe6c641/blob" alt="HashiCorp Certified: Consul Associate (002)" title="HashiCorp Certified: Consul Associate (002)" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/c8ba8fa6-ab8b-4df7-879f-4ae7b98b2765/blob" alt="CompTIA Linux+ ce Certification" title="CompTIA Linux+ ce Certification" width="92"></a>
 </p>
+
+<p align="center"><strong>Observability &amp; APM</strong></p>
 
 <p align="center">
-<a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" title="AWS Certified Solutions Architect – Associate" width="74"></a>
-  &nbsp;
-<a href="https://www.credly.com/badges/7d9448c4-5a9b-47f0-a205-476997efddfd/public_url"><img src="https://images.credly.com/images/33f08b7e-fa6a-41cd-810a-21cc1c336f6d/image.png" alt="Professional Cloud DevOps Engineer Certification" title="Professional Cloud DevOps Engineer Certification" width="74"></a>
-  &nbsp;
-<a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" alt="CKA: Certified Kubernetes Administrator" title="CKA: Certified Kubernetes Administrator" width="74"></a>
-  &nbsp;
-<a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" alt="CKAD: Certified Kubernetes Application Developer" title="CKAD: Certified Kubernetes Application Developer" width="74"></a>
+  <a href="https://www.credly.com/badges/26026ce5-bc66-4ee2-9304-5e1882c59465/public_url"><img src="https://images.credly.com/images/3d3f7131-83a4-4427-8a68-150ca90bcc23/blob" alt="OTCA: OpenTelemetry Certified Associate" title="OTCA: OpenTelemetry Certified Associate" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/a095f30e-daad-4ba9-ac9e-aaeb90602b66/public_url"><img src="https://images.credly.com/images/1435c0bc-5a70-4618-a65f-b5da82d29fd2/blob" alt="Datadog Certified: APM &amp; Distributed Tracing Fundamentals" title="Datadog Certified: APM &amp; Distributed Tracing Fundamentals" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/bf5db6b4-99cc-4244-8ead-18da83659f90/public_url"><img src="https://images.credly.com/images/0d14cdae-32ce-4941-ac18-6ed93f628d33/blob" alt="Dynatrace Implementation Professional Certification" title="Dynatrace Implementation Professional Certification" width="92"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/a1bc7cdc-65c8-4135-9d47-475e29f8c296"><img src="https://images.credly.com/images/ee1c3418-05e1-48b7-84e1-aa26076a2f41/image.png" alt="Splunk O11y Cloud Certified Metrics User" title="Splunk O11y Cloud Certified Metrics User" width="92"></a>
 </p>
-
-<p align="center">
-<a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/6727cc49-654e-4d0d-8f17-0baa5e1be7f1/blob" alt="HashiCorp Certified: Terraform Associate (003)" title="HashiCorp Certified: Terraform Associate (003)" width="74"></a>
-  &nbsp;
-<a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/df4166cd-84b7-444f-8972-ecc1e1f55783/blob" alt="HashiCorp Certified: Vault Associate (002)" title="HashiCorp Certified: Vault Associate (002)" width="74"></a>
-  &nbsp;
-<a href="https://www.credly.com/badges/3055d1db-abcf-4d12-9de3-639aa9073626/public_url"><img src="https://images.credly.com/images/8d1dd8e5-c702-4ba1-9167-1d58bbe6c641/blob" alt="HashiCorp Certified: Consul Associate (002)" title="HashiCorp Certified: Consul Associate (002)" width="74"></a>
-  &nbsp;
-<a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/c8ba8fa6-ab8b-4df7-879f-4ae7b98b2765/blob" alt="CompTIA Linux+ ce Certification" title="CompTIA Linux+ ce Certification" width="74"></a>
-</p>
-
-</details>
 
 [View all credentials on Credly](https://www.credly.com/users/vedric)
 
