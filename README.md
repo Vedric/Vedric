@@ -80,6 +80,12 @@ I built a shared secrets management platform with HashiCorp Vault on Azure Kuber
 <summary>Previous certifications (expired)</summary>
 
 <p align="center">
+  <a href="https://learn.microsoft.com/credentials/certifications/devops-engineer"><img src="https://learn.microsoft.com/fr-fr/media/learn/certification/badges/microsoft-certified-expert-badge.svg" alt="Microsoft Certified: DevOps Engineer Expert" title="Microsoft Certified: DevOps Engineer Expert" width="74"></a><br>
+  <a href="https://learn.microsoft.com/credentials/certifications/devops-engineer">Microsoft Certified: DevOps Engineer Expert</a><br>
+  <sub>October 2025 – October 2026</sub>
+</p>
+
+<p align="center">
 <a href="https://www.credly.com/users/vedric"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="AWS Certified Solutions Architect – Associate" title="AWS Certified Solutions Architect – Associate" width="74"></a>
   &nbsp;
 <a href="https://www.credly.com/badges/7d9448c4-5a9b-47f0-a205-476997efddfd/public_url"><img src="https://images.credly.com/images/33f08b7e-fa6a-41cd-810a-21cc1c336f6d/image.png" alt="Professional Cloud DevOps Engineer Certification" title="Professional Cloud DevOps Engineer Certification" width="74"></a>
